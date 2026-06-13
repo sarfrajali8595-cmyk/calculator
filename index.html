@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: 2px solid black;
+            width: 50px;
+            position: relative;
+            top: -40px;
+        }
+
+        .btn{
+            margin-top: 30px;
+            margin-left: -47px;
+            border: 1px solid black;
+        }
+
+
+      
+    </style>
+</head>
+<body>
+    <h1>claculator</h1>
+    <form>
+        <input type="text" id="a" class="box" >
+        <input type="text" id="b" class="box" >
+        <button type="button" class="btn" onclick="add()">+</button>
+        <button type="button" class="btn" onclick="sub()">-</button>
+        <button type="button" class="btn" onclick="multiply()">*</button>
+        <button type="button" class="btn" onclick="divide()">/</button>
+        
+
+
+    </form>
+        <p>result : <span id="result"></span></p>
+
+    <script>
+         function add (){
+            var num1 = document.getElementById("a").value
+            var num2 = document.getElementById("b").value
+
+
+            var c = parseInt(num1)+ parseInt(num2)
+
+            document.getElementById("result").innerHTML = c
+           
+         }
+
+         
+
+       function sub (){
+            var num1 = document.getElementById("a").value
+            var num2 = document.getElementById("b").value
+
+
+            var c = parseInt(num1)-parseInt(num2)
+
+            
+            document.getElementById("result").innerHTML = c
+
+
+           
+         }
+
+
+          function multiply (){
+            var num1 = document.getElementById("a").value
+            var num2 = document.getElementById("b").value
+
+
+            var c = parseInt(num1)* parseInt(num2)
+
+            document.getElementById("result").innerHTML = c
+           
+         }
+
+          function divide (){
+            var num1 = document.getElementById("a").value
+            var num2 = document.getElementById("b").value
+
+
+            var c = parseInt(num1) / parseInt(num2)
+
+            document.getElementById("result").innerHTML = c
+           
+         }
+
+         
+
+    </script>
+</body>
+</html>
